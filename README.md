@@ -135,7 +135,7 @@ Open the **Workbench** at <http://localhost:3002>. *Hello World* and *Hello Java
 | Credentials manager | <http://localhost:3002/credentials-manager/ui/> |
 | Your worker (actuator) | <http://localhost:8090/actuator/health> |
 | Temporal UI | <http://localhost:38081> |
-| Kafka UI | <http://localhost:38082> |
+| Redpanda Console | <http://localhost:38082> |
 | MinIO console | <http://localhost:39001> (`minioadmin` / `minioadmin`) |
 
 ---
