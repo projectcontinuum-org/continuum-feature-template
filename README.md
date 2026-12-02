@@ -221,7 +221,7 @@ The worker reads these environment variables. The defaults point at the local st
 | `CONTINUUM_KAFKA_MAIN_SCHEMA_REGISTRY` | `http://localhost:38080` | Schema registry |
 | `CONTINUUM_MINIO_ENDPOINT` | `http://localhost:39000` | Object storage for node data |
 | `CONTINUUM_MINIO_USERNAME` / `CONTINUUM_MINIO_PASSWORD` | `minioadmin` | MinIO credentials |
-| `CONTINUUM_CACHE_STORAGE_PATH` | `./.continuum-cache/workflow-data` | Local scratch space |
+| `CONTINUUM_CACHE_STORAGE_PATH` | `./.continuum-cache/worker/workflow-data` | Local scratch space |
 | `SERVER_PORT` | `8090` | Worker HTTP port (8080 is taken by the api-server) |
 
 ---
