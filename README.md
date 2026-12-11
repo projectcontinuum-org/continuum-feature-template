@@ -8,12 +8,12 @@
 
 <div align="center">
   <a href="https://github.com/projectcontinuum-org/continuum-feature-template/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/projectcontinuum-org/continuum-feature-template/ci.yml?branch=main&label=build&logo=github" alt="Build"></a>
-  <a href="https://central.sonatype.com/namespace/org.projectcontinuum.core"><img src="https://img.shields.io/badge/Continuum_Platform-0.0.20-0F766E" alt="Continuum Platform 0.0.20"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.2">
+  <a href="https://central.sonatype.com/namespace/org.projectcontinuum.core"><img src="https://img.shields.io/badge/Continuum_Platform-0.0.23-0F766E" alt="Continuum Platform 0.0.23"></a>
+  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
   <img src="https://img.shields.io/badge/Java-supported-ED8B00?logo=openjdk&logoColor=white" alt="Java supported">
-  <img src="https://img.shields.io/badge/Spring_Boot-4.0.6-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot 4.0.6">
-  <img src="https://img.shields.io/badge/JDK-21-red?logo=openjdk&logoColor=white" alt="JDK 21">
-  <img src="https://img.shields.io/badge/Gradle-8.14-02303A?logo=gradle&logoColor=white" alt="Gradle 8.14">
+  <img src="https://img.shields.io/badge/Spring_Boot-4.2.0-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot 4.2.0">
+  <img src="https://img.shields.io/badge/JDK-25-red?logo=openjdk&logoColor=white" alt="JDK 25">
+  <img src="https://img.shields.io/badge/Gradle-9.9.4-02303A?logo=gradle&logoColor=white" alt="Gradle 9.9.4">
   <img src="https://img.shields.io/badge/Temporal-1.28-000000?logo=temporal&logoColor=white" alt="Temporal 1.28">
   <img src="https://img.shields.io/badge/Nodes-2_examples-10B981" alt="2 example nodes">
   <a href="https://docs.projectcontinuum.org/docs/contributing/create-new-nodes"><img src="https://img.shields.io/badge/docs-Create_New_Nodes-3B82F6?logo=readthedocs&logoColor=white" alt="Docs"></a>
@@ -69,14 +69,14 @@ Both nodes read a table, append a greeting column built from a configurable sour
 
 | Component | Version | Provided by |
 |-----------|---------|-------------|
-| Continuum platform (`continuum-commons`, worker starter) | `0.0.20` | `continuumPlatformVersion` in `gradle.properties` |
-| Kotlin | 2.2 | `org.projectcontinuum.feature` plugin |
-| Java toolchain | 21 | Gradle plugin |
-| Spring Boot / Spring Cloud | 4.0.6 / 2025.1.1 | Gradle plugin (BOM) |
+| Continuum platform (`continuum-commons`, worker starter) | `0.0.23` | `continuumPlatformVersion` in `gradle.properties` |
+| Kotlin | 2.4 | `org.projectcontinuum.feature` plugin |
+| Java toolchain | 25 | Gradle plugin |
+| Spring Boot / Spring Cloud | 4.2.0 / 2026.0.0 | Gradle plugin (BOM) |
 | Temporal SDK | 1.28.0 | Gradle plugin (BOM) |
 | Jackson | 3.x (`tools.jackson.*`) | Gradle plugin |
 | Tests | JUnit 5 + Mockito / mockito-kotlin | Gradle plugin |
-| Container image | Jib on `eclipse-temurin:21-jre` | `org.projectcontinuum.worker` plugin |
+| Container image | Jib on `eclipse-temurin:25-jre` | `org.projectcontinuum.worker` plugin |
 
 All Continuum artifacts and Gradle plugins are on **Maven Central**, so you don't need a GitHub token or a private registry.
 
@@ -91,7 +91,7 @@ All Continuum artifacts and Gradle plugins are on **Maven Central**, so you don'
 
 | Requirement | Version | Check |
 |-------------|---------|-------|
-| JDK | 21+ | `java -version` |
+| JDK | 25+ | `java -version` |
 | Docker + Compose | 20.10+ / v2 | `docker compose version` |
 | RAM for containers | ~8 GB | — |
 

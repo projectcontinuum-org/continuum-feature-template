@@ -1,5 +1,5 @@
 pluginManagement {
-    val continuumPlatformVersion: String by settings
+    val continuumPlatformVersion = providers.gradleProperty("continuumPlatformVersion").get()
     repositories {
         mavenLocal()
         mavenCentral()
