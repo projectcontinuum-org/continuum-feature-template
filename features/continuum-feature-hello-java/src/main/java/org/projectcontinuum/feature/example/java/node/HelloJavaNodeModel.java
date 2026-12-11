@@ -152,7 +152,10 @@ public class HelloJavaNodeModel extends ProcessNodeModel {
             propertiesUiSchema,                  // propertiesUISchema
             null,                                // status
             null,                                // nodeProgress
-            null                                 // retryOptions (null = workflow default)
+            null,                                // iterationCount (loop runtime state, set by the backend)
+            null,                                // maxIterations (loop runtime state, set by the backend)
+            null,                                // retryOptions (null = workflow default)
+            null                                 // collapsed (loop editor state)
     );
 
     @NotNull

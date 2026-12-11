@@ -39,11 +39,11 @@ cd docker && docker compose up -d   # local Continuum stack (Workbench on :3002)
 ./gradlew :worker:bootRun           # run the worker on :8090 against the local stack
 ```
 
-Prerequisites: JDK 21, Docker. All dependencies resolve from Maven Central; no tokens needed.
+Prerequisites: JDK 25, Docker. All dependencies resolve from Maven Central; no tokens needed.
 
 ## Versions
 
-- `gradle.properties` is the single source of truth: `continuumPlatformVersion` (platform/plugins, currently 0.0.20) and `featureVersion` (this repo's modules, worker image and chart `appVersion`).
+- `gradle.properties` is the single source of truth: `continuumPlatformVersion` (platform/plugins, currently 0.0.23) and `featureVersion` (this repo's modules, worker image and chart `appVersion`).
 - Module `build.gradle.kts` files must read both via `property(...)`; never hardcode. The plugin's built-in `continuumVersion` default is stale.
 - Bump `featureVersion` whenever `features/` or `worker/` change. CI (`validate-versions.yml`) enforces it and requires `charts/*/Chart.yaml` `appVersion` to match.
 
